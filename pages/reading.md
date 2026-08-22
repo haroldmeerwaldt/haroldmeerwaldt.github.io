@@ -8,6 +8,7 @@ subtitle: "Reading"
 I have read the following books related to software engineering.
 
 |Year read|Author(s)|Title
+|In progress|José Haro Peralta|[Microservice APIs: Using Python, Flask, FastAPI, OpenAPI and more](https://search.worldcat.org/title/1370606741){:target="_blank"}
 |In progress|Aurélien Géron|[Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems](https://www.worldcat.org/title/1346503549){:target="_blank"}
 |In progress|Stephen Prata|[C++ Primer Plus](http://www.worldcat.org/oclc/867138379){:target="_blank"}
 |2026|Winters, Manshreck, Wright|[Software Engineering at Google: Lessons Learned from Programming Over Time](https://search.worldcat.org/title/1228515914){:target="_blank"}
