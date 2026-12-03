@@ -24,6 +24,7 @@ I have contributed to the following (public) reports, articles, and theses, as a
 
 |Year|Journal|Title|arXiv
 |---|---|---|---
+|2026|Preprint only|[SpinControl: Control Software for Prototyping and Benchmarking of Spin-Qubit Devices and Measurement Protocols](https://publications.tno.nl/publication/34646910/KUgNxK8d/Meerwaldt-2026-SpinControl.pdf){:target="_blank"}|[(pdf)](https://arxiv.org/pdf/2610.23316){:target="_blank"}
 |2014|Nature Communications|[Observation of decoherence in a carbon nanotube mechanical resonator](https://doi.org/10.1038/ncomms6819){:target="_blank"}|[(pdf)](https://arxiv.org/pdf/1503.06815){:target="_blank"}
 |2013|Applied Physics Letters|[Submicrosecond-timescale readout of carbon nanotube mechanical motion](https://doi.org/10.1063/1.4817755){:target="_blank"}|[(pdf)](https://arxiv.org/pdf/1310.1470){:target="_blank"}
 |2013|Nature Communications|[Large spin-orbit coupling in carbon nanotubes](https://doi.org/10.1038/ncomms2584){:target="_blank"}|[(pdf)](https://arxiv.org/pdf/1304.3234){:target="_blank"}
